@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "bengaluru-park-analysis"
+version = "1.0.0"
+description = "Reproducible GIS park-accessibility and preliminary site-selection pipeline"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+[tool.setuptools.packages.find]
+include = ["src*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+[project.scripts]
+park-analysis = "src.pipeline:main"
+park-data = "src.data.download:main"

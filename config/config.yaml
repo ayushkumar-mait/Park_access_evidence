@@ -1,0 +1,121 @@
+study_area:
+  name: Bengaluru Urban district
+  boundary: data/processed/bangalore_boundary.geojson
+  boundary_version: OSM relation 2020589; snapshot date unknown; supplied ZIP dated
+    2025-12-12
+  metric_crs: EPSG:32643
+  geographic_bounds: &id001
+  - 77.0
+  - 12.4
+  - 78.2
+  - 13.5
+paths:
+  parks: data/raw/parks_tagged.gpkg
+  residential: data/raw/bangalore_landuse.geojson
+  network: data/cache/network_raw/network.json
+  entrances: data/raw/entrances.gpkg
+  population: data/raw/population.tif
+  landcover: data/raw/landcover.tif
+  obstacles: data/raw/obstacles.gpkg
+  restrictions: data/raw/restrictions.gpkg
+  wards: data/raw/wards.gpkg
+  parcels: data/raw/verified_parcels.gpkg
+  landsat_manifest: data/raw/landsat_scenes.json
+  output: output
+  legacy_parks: data/raw/bangalore_parks.geojson
+  manual_entrances: data/raw/manual_entrances.gpkg
+accessibility:
+  thresholds_m:
+  - 500
+  - 800
+  - 1000
+  selection_threshold_m: 800
+  max_snap_m: 100
+  entrance_boundary_tolerance_m: 15
+  allow_estimated_entrances: true
+  scenario: provisional
+land:
+  allowed_worldcover_classes:
+  - 30
+  - 60
+  min_area_m2: 5000
+  min_compactness: 0.05
+  road_buffer_m: 8
+  railway_buffer_m: 15
+  max_candidate_connection_m: 100
+  require_restrictions: true
+  landcover_resolution_m: 20
+  processing_chunk_size: 256
+population:
+  units: people_per_cell
+  year: 2025
+  source_url: https://api.worldpop.org/v3/raster
+heat:
+  hot_months:
+  - 3
+  - 4
+  - 5
+  max_st_uncertainty_k: 3.0
+  max_scene_cloud_percent: 30
+  min_valid_fraction: 0.5
+  year: 2025
+baseline:
+  cell_size_m: 100
+  service_distance_m: 800
+  parks: data/raw/bangalore_parks.geojson
+model:
+  top_n: 10
+  weights:
+    population: 0.3
+    deficit: 0.25
+    feasibility: 0.2
+    heat: 0.15
+    connectivity: 0.1
+  missing_heat: exclude_candidate
+  scenarios:
+    population_priority:
+      population: 0.5
+      deficit: 0.2
+      feasibility: 0.15
+      heat: 0.1
+      connectivity: 0.05
+    accessibility_priority:
+      population: 0.2
+      deficit: 0.45
+      feasibility: 0.15
+      heat: 0.1
+      connectivity: 0.1
+    heat_priority:
+      population: 0.2
+      deficit: 0.2
+      feasibility: 0.15
+      heat: 0.35
+      connectivity: 0.1
+    balanced:
+      population: 0.2
+      deficit: 0.2
+      feasibility: 0.2
+      heat: 0.2
+      connectivity: 0.2
+  connectivity_reference_degree: 4
+  connectivity_decay_m: 100
+  min_beneficiary_heat_fraction: 0.8
+acquisition:
+  network_buffer_m: 1500
+  regional_url: https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf
+  max_regional_bytes: 800000000
+exports:
+  max_geojson_features: 10000
+study_areas:
+  district:
+    name: Bengaluru Urban district
+    boundary: data/processed/bangalore_boundary.geojson
+    boundary_version: OSM relation 2020589; snapshot date unknown; supplied ZIP dated
+      2025-12-12
+    metric_crs: EPSG:32643
+    geographic_bounds: *id001
+  municipal:
+    name: "GBA municipal boundary \u2014 requires authenticated current GIS source"
+    boundary: null
+    boundary_version: null
+    validated: false
