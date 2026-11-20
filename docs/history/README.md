@@ -1,0 +1,1 @@
+Historical documents preserve the previous 2026-11-14 implementation record. Their counts and claims are superseded by the current completion and execution reports. They are not final validation evidence.
