@@ -1,0 +1,15 @@
+{
+  "source_url": "https://api.worldpop.org/v3/population",
+  "request_year": 2025,
+  "comparison_scope": "Independent API aggregation of the same WorldPop product; not independent census accuracy validation",
+  "status_code": 200,
+  "response": {
+    "total_population": 8675790.26,
+    "area_km2": 2191.6444,
+    "population_density": 3958.58,
+    "data_year": 2025,
+    "data_source": "WorldPop Global2 R2025A, 100 m",
+    "processing_time_ms": 287,
+    "task_id": "f253cf2c-603f-4d2c-a4cb-d4d6f613ec4e"
+  }
+}

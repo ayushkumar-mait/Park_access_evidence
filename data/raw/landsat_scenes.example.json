@@ -1,0 +1,16 @@
+{
+  "scenes": [
+    {
+      "scene_id": "REPLACE_WITH_REAL_LANDSAT_SCENE_ID",
+      "platform": "LANDSAT_9",
+      "collection": "02",
+      "processing_level": "L2SP",
+      "datetime": "2025-04-01T05:00:00Z",
+      "cloud_cover_percent": 10,
+      "st_b10": "landsat/SCENE_ST_B10.TIF",
+      "qa_pixel": "landsat/SCENE_QA_PIXEL.TIF",
+      "qa_radsat": "landsat/SCENE_QA_RADSAT.TIF",
+      "st_qa": "landsat/SCENE_ST_QA.TIF"
+    }
+  ]
+}

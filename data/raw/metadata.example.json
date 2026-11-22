@@ -1,0 +1,9 @@
+{
+  "provider": "REPLACE WITH ACTUAL PROVIDER",
+  "source_url": "REPLACE WITH EXACT PRODUCT URL",
+  "vintage": "REPLACE WITH PRODUCT YEAR / VERSION",
+  "license": "REPLACE WITH VERIFIED LICENSE",
+  "resolution": "REPLACE WITH NATIVE RESOLUTION AND UNITS",
+  "coverage": "Bengaluru Urban district, verify raster coverage",
+  "quality_limitations": "Record NoData, classification uncertainty and known omissions"
+}

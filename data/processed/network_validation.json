@@ -1,0 +1,19 @@
+{
+  "source_graph_sha256": "931ea56560d55bcc7ca7dd459ba34a7e279f024142be51810d3bf2b691cb8748",
+  "sanitized_graph_sha256": "3b1f2ffd4c6576a0e150a5be4c495333a9936512d369c1bbc442bb5cfcb9f7c4",
+  "dependencies": {
+    "obstacles": "7345c901b2adeaaf04a74482eb640a46820149e0cb08196cca7baf7428abaec1",
+    "entrances": "85d4958fc12d36567054494df7b1f225ee59b8b1706d24da2439c2726d23cc7d",
+    "algorithm": "pedestrian-precedence-v2"
+  },
+  "report": {
+    "removed_directed_wall_edges_without_mapped_gate": 400,
+    "removed_directed_water_edges_without_mapped_bridge_tunnel_ford": 1410,
+    "removed_directed_edges_total": 1810,
+    "graph_nodes": 800013,
+    "directed_edges": 1777285,
+    "weak_components": 2568,
+    "mapping_uncertainty": "Conservative source-geometry check, not field validation; imperfect shorelines/walls can cause false disconnections. Mapped gates are not proof that they are open.",
+    "grade_separation": "Crossing lines are never joined; mapped bridge/tunnel ways retain source topology."
+  }
+}

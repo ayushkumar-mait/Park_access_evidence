@@ -1,0 +1,101 @@
+{
+  "selection": "Least scene-cloud-cover image per month; first catalog page (up to 100); review spatial coverage",
+  "scenes": [
+    {
+      "scene_id": "LC08_L2SP_144051_20250329_02_T1",
+      "platform": "LANDSAT_8",
+      "collection": "02",
+      "processing_level": "L2SP",
+      "datetime": "2025-03-29T05:10:31.714411Z",
+      "cloud_cover_percent": 0.28,
+      "source_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250329_02_T1",
+      "assets": {
+        "st_b10": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_ST_B10.TIF",
+          "sha256": "11212fd04d8c0de35e8dea3e777dcf3f9abd1a55e76eb1d0926a1c3e61af12f1"
+        },
+        "qa_pixel": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_QA_PIXEL.TIF",
+          "sha256": "8a58c47fa8f8ea02808bbfca2ab51d6e14897dea97b09ec3f05517b3f32f53d7"
+        },
+        "qa_radsat": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_QA_RADSAT.TIF",
+          "sha256": "9d390e514e122e555a783449ce9b7f4077382ed243f7720ed188bf9c0c676856"
+        },
+        "st_qa": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_ST_QA.TIF",
+          "sha256": "ca63f6fecedb585da4acdc418a41bbe504d4997eaf648b86bb3803aef54c6b58"
+        }
+      },
+      "st_b10": "landsat/LC08_L2SP_144051_20250329_02_T1_st_b10.tif",
+      "qa_pixel": "landsat/LC08_L2SP_144051_20250329_02_T1_qa_pixel.tif",
+      "qa_radsat": "landsat/LC08_L2SP_144051_20250329_02_T1_qa_radsat.tif",
+      "st_qa": "landsat/LC08_L2SP_144051_20250329_02_T1_st_qa.tif"
+    },
+    {
+      "scene_id": "LC08_L2SP_144051_20250414_02_T1",
+      "platform": "LANDSAT_8",
+      "collection": "02",
+      "processing_level": "L2SP",
+      "datetime": "2025-04-14T05:10:26.023386Z",
+      "cloud_cover_percent": 0.92,
+      "source_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250414_02_T1",
+      "assets": {
+        "st_b10": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250414_20250424_02_T1/LC08_L2SP_144051_20250414_20250424_02_T1_ST_B10.TIF",
+          "sha256": "5b19437a02e74d7bbcc8c2d106c8986feae26314a87cbe2d5fa8b9531f9e6fa8"
+        },
+        "qa_pixel": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250414_20250424_02_T1/LC08_L2SP_144051_20250414_20250424_02_T1_QA_PIXEL.TIF",
+          "sha256": "bd59d71d861e668c6646402ce6ff963f0a799dcb65d7431642909998df507562"
+        },
+        "qa_radsat": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250414_20250424_02_T1/LC08_L2SP_144051_20250414_20250424_02_T1_QA_RADSAT.TIF",
+          "sha256": "b25fb8c55f7b318cb5de2c17f221b7b2e50bd28962e1cbd4e3a6d9c7ea513159"
+        },
+        "st_qa": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250414_20250424_02_T1/LC08_L2SP_144051_20250414_20250424_02_T1_ST_QA.TIF",
+          "sha256": "facdf60deef86914e4027f0b47adf8cfd4ccdcd29cdd0b22b9652b7967224c58"
+        }
+      },
+      "st_b10": "landsat/LC08_L2SP_144051_20250414_02_T1_st_b10.tif",
+      "qa_pixel": "landsat/LC08_L2SP_144051_20250414_02_T1_qa_pixel.tif",
+      "qa_radsat": "landsat/LC08_L2SP_144051_20250414_02_T1_qa_radsat.tif",
+      "st_qa": "landsat/LC08_L2SP_144051_20250414_02_T1_st_qa.tif"
+    },
+    {
+      "scene_id": "LC09_L2SP_144051_20250508_02_T1",
+      "platform": "LANDSAT_9",
+      "collection": "02",
+      "processing_level": "L2SP",
+      "datetime": "2025-05-08T05:10:31.868853Z",
+      "cloud_cover_percent": 5.73,
+      "source_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_144051_20250508_02_T1",
+      "assets": {
+        "st_b10": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250508_20250513_02_T1/LC09_L2SP_144051_20250508_20250513_02_T1_ST_B10.TIF",
+          "sha256": "58373141ceb900182e6d7533cf14da4d6041a68de3bc5a98d435fbd9022f3ca1"
+        },
+        "qa_pixel": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250508_20250513_02_T1/LC09_L2SP_144051_20250508_20250513_02_T1_QA_PIXEL.TIF",
+          "sha256": "c75b5fdbec1f2b3abf0e841c017b832578b35bd85d05ff80a68472e87392d6f7"
+        },
+        "qa_radsat": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250508_20250513_02_T1/LC09_L2SP_144051_20250508_20250513_02_T1_QA_RADSAT.TIF",
+          "sha256": "c8778b01930d56661068e64114e0d9c24ccfcee118f4bace74e623a4d6704678"
+        },
+        "st_qa": {
+          "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC09_L2SP_144051_20250508_20250513_02_T1/LC09_L2SP_144051_20250508_20250513_02_T1_ST_QA.TIF",
+          "sha256": "d73ebed1cd6d0d643400d85b017917c9d1b2ec9eeb2c0893c03103fa8c795ecb"
+        }
+      },
+      "st_b10": "landsat/LC09_L2SP_144051_20250508_02_T1_st_b10.tif",
+      "qa_pixel": "landsat/LC09_L2SP_144051_20250508_02_T1_qa_pixel.tif",
+      "qa_radsat": "landsat/LC09_L2SP_144051_20250508_02_T1_qa_radsat.tif",
+      "st_qa": "landsat/LC09_L2SP_144051_20250508_02_T1_st_qa.tif"
+    }
+  ],
+  "processing_notes": [
+    "Clipped QA_RADSAT uses NoData 65535 to preserve valid flag value zero. Pixels outside district are also excluded by ST_B10 fill/geometry mask."
+  ]
+}
