@@ -1,0 +1,13 @@
+from pathlib import Path
+import json
+import pandas as pd,numpy as np
+R=Path(__file__).resolve().parents[1];A=R/'output/reports/completion_evidence';rank=pd.read_csv(R/'output/tables/ranked_candidates.csv');unresolved=pd.read_csv(R/'output/tables/candidates_heat_unresolved.csv');allc=pd.concat([rank,unresolved]);cov=json.loads((R/'output/tables/candidate_coverage.json').read_text());d=pd.read_parquet(R/'output/tables/demand.parquet');under=d[d.walking_distance_m>800].set_index('cell_id');raw=[]
+for row in allc.itertuples():
+ people=under.loc[cov[row.candidate_id]];pop=people.population.sum();valid=np.isfinite(people.surface_temperature_c);fraction=people.loc[valid,'population'].sum()/pop
+ heat=np.average(people.loc[valid,'surface_temperature_c'],weights=people.loc[valid,'population']) if fraction>=.8 and valid.any() else np.nan
+ deficit=np.average(np.clip((np.minimum(people.walking_distance_m,1600)-800)/800,0,1),weights=people.population)
+ raw.append((row.candidate_id,pop,fraction,heat,deficit))
+f=pd.DataFrame(raw,columns=['candidate_id','pop','fraction','raw_heat','raw_deficit']).set_index('candidate_id');given=allc.set_index('candidate_id');pn=(f['pop']-f['pop'].min())/(f['pop'].max()-f['pop'].min());h=f.raw_heat.dropna();hn=(h-h.min())/(h.max()-h.min())
+meta=json.loads((R/'data/cache/network_raw/network.json').read_text());edges=pd.concat([pd.read_parquet(R/'data/cache/network_raw'/s,columns=['u','v']) for s in meta['edge_files']]);both=pd.concat([edges,edges.rename(columns={'u':'v','v':'u'})]);degree=both.groupby('u').v.nunique();conn=np.minimum(pd.to_numeric(given.network_node).map(degree)/4,1)*np.maximum(0,1-given.connection_m/100)
+out={'rows_ranked_and_heat_unresolved':len(allc),'potential_population_max_error':float(abs(f['pop']-given.potential_underserved_population).max()),'heat_fraction_max_error':float(abs(f.fraction-given.heat_valid_beneficiary_fraction).max()),'raw_heat_max_error_c':float(abs(f.raw_heat-given.beneficiary_heat_c).max()),'raw_deficit_max_error':float(abs(f.raw_deficit-given.mean_deficit_raw).max()),'normalized_population_max_error':float(abs(pn-given.population).max()),'normalized_heat_max_error':float(abs(hn-given.heat).max()),'feasibility_max_error':float(abs(np.sqrt(given.compactness)-given.feasibility).max()),'connectivity_max_error':float(abs(conn-given.connectivity).max()),'missing_heat_unranked':int(f.raw_heat.isna().sum()),'criterion_pearson_correlations':rank[['population','deficit','feasibility','heat','connectivity']].corr().to_dict()}
+(A/'criteria_checks.json').write_text(json.dumps(out,indent=2));print(json.dumps(out,indent=2))
