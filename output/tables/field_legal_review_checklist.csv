@@ -1,0 +1,11 @@
+candidate_id,latitude,longitude,estimated_entry_latitude,estimated_entry_longitude,area_m2,legal_status,field_visit_date,reviewer,gate_access_evidence,ownership_record_reference,planning_record_reference,review_decision
+site_f1c166bca69414,12.882261221367003,77.61728124420566,12.882445920092643,77.61764807958295,7634.113101894701,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_3335c38fac423a,12.931472983145323,77.56313096259562,12.931383025779672,77.56263008984078,9371.004237851997,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_652b9b957d93c5,12.711135320315407,77.70108880548896,12.71130881910483,77.70043353800969,12358.77062144346,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_5d880400a20249,13.011312965874723,77.52381489702013,13.011077457782731,77.52354898907637,5447.499001372701,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_0dfcf34cff2404,13.021716689674083,77.67954089716585,13.021269863235657,77.67943927605955,5005.4050048460085,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_c7fee226d22f1f,13.033295016682425,77.55334006123965,13.032776035695688,77.55273552194154,9771.89349565337,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_d3f66acaf87679,12.885709831918227,77.57617168527872,12.885351511980192,77.57613527935136,5356.823717086021,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_3cbafd256eae9d,12.919480874904414,77.52804694631617,12.920171315612588,77.52797242450812,10161.86648007612,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_280a1c1cff2e04,12.886295217302361,77.67192313646089,12.886188998362977,77.67238242495213,7489.215285261687,Legal availability unverified,pending,pending,pending,pending,pending,pending
+site_b0ae57502b253b,13.043995453716393,77.52128942878574,13.044091739667001,77.52110610217711,5195.81582374422,Legal availability unverified,pending,pending,pending,pending,pending,pending
