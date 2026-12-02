@@ -1,0 +1,218 @@
+[
+  {
+    "file": "baseline_grid.gpkg",
+    "features": 221482,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "before_after.gpkg",
+    "features": 232578,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "building_exclusions.gpkg",
+    "features": 828410,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "candidate_entrances.gpkg",
+    "features": 4571,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "candidate_land.gpkg",
+    "features": 4571,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "euclidean_desert.gpkg",
+    "features": 1,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "euclidean_matched_provisional.gpkg",
+    "features": 1,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "euclidean_matched_strict.gpkg",
+    "features": 1,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "euclidean_service.gpkg",
+    "features": 1,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "existing_green_spaces.gpkg",
+    "features": 4922,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "land_exclusions.gpkg",
+    "features": 1088854,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "mapped_protected_areas.gpkg",
+    "features": 20,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "park_entrances.gpkg",
+    "features": 518,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "park_entrances_provisional.gpkg",
+    "features": 518,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "park_entrances_strict.gpkg",
+    "features": 1,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "pedestrian_network.gpkg",
+    "features": 813853,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "population_demand.gpkg",
+    "features": 232578,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "population_surface_heat.gpkg",
+    "features": 232578,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "potential_open_land.gpkg",
+    "features": 60293,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "protected_restricted_exclusions.gpkg",
+    "features": 6540,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "public_parks.gpkg",
+    "features": 41,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "ranked_candidate_locations.gpkg",
+    "features": 4030,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "residential.gpkg",
+    "features": 8285,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "restricted_parks.gpkg",
+    "features": 695,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "sample_routes.gpkg",
+    "features": 10,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "selected_sites.gpkg",
+    "features": 10,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "study_boundary.gpkg",
+    "features": 1,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "suitability.gpkg",
+    "features": 4030,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "top10_candidate_locations.gpkg",
+    "features": 10,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "transport_exclusions.gpkg",
+    "features": 244312,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "underserved_population.gpkg",
+    "features": 221991,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "unknown_access_parks.gpkg",
+    "features": 4186,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "walking_accessibility.gpkg",
+    "features": 232578,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "walking_accessibility_provisional.gpkg",
+    "features": 232578,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "walking_accessibility_strict.gpkg",
+    "features": 232578,
+    "valid": true,
+    "within_study_area": true
+  },
+  {
+    "file": "water_exclusions.gpkg",
+    "features": 2550,
+    "valid": true,
+    "within_study_area": true
+  }
+]

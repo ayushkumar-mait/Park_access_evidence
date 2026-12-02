@@ -1,0 +1,10 @@
+{
+  "removed_directed_wall_edges_without_mapped_gate": 400,
+  "removed_directed_water_edges_without_mapped_bridge_tunnel_ford": 1410,
+  "removed_directed_edges_total": 1810,
+  "graph_nodes": 800013,
+  "directed_edges": 1777285,
+  "weak_components": 2568,
+  "mapping_uncertainty": "Conservative source-geometry check, not field validation; imperfect shorelines/walls can cause false disconnections. Mapped gates are not proof that they are open.",
+  "grade_separation": "Crossing lines are never joined; mapped bridge/tunnel ways retain source topology."
+}

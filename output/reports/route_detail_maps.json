@@ -1,0 +1,65 @@
+{
+  "run_started_utc": "2026-12-01T07:48:14.824215+00:00",
+  "routes": [
+    {
+      "cell_id": "r124_c273",
+      "file": "maps/sample_route_01_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r205_c357",
+      "file": "maps/sample_route_02_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r255_c389",
+      "file": "maps/sample_route_03_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r284_c337",
+      "file": "maps/sample_route_04_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r306_c459",
+      "file": "maps/sample_route_05_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r326_c320",
+      "file": "maps/sample_route_06_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r363_c280",
+      "file": "maps/sample_route_07_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r388_c391",
+      "file": "maps/sample_route_08_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r426_c333",
+      "file": "maps/sample_route_09_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    },
+    {
+      "cell_id": "r538_c453",
+      "file": "maps/sample_route_10_detail.png",
+      "distance_matches": true,
+      "field_review": "pending"
+    }
+  ]
+}

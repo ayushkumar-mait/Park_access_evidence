@@ -1,0 +1,417 @@
+{
+  "boundary": {
+    "crs": "EPSG:32643",
+    "area_km2": 2194.194451122286,
+    "bounds4326": [
+      77.32553040000002,
+      12.658493799999999,
+      77.8369637,
+      13.234676200000001
+    ],
+    "valid": true
+  },
+  "population": {
+    "total_independent": 8675732.021633247,
+    "stored_total": 8675732.02163326,
+    "positive_intersecting_cells": 232578,
+    "stored_cells": 232578,
+    "unique_ids": true,
+    "max_cell_difference": 2.9458835371087844e-10,
+    "unmatched_ids": 0,
+    "crs": "EPSG:4326",
+    "nodata": -99999.0,
+    "raster_shape": [
+      692,
+      615
+    ],
+    "resolution": [
+      0.0008333333299999986,
+      0.0008333333299999999
+    ]
+  },
+  "park_counts": {
+    "classes": {
+      "unknown": 4186,
+      "private": 673,
+      "public": 41,
+      "restricted": 22
+    },
+    "strict": 33,
+    "provisional": 281,
+    "unknown_routed_eligible": 240,
+    "strict_unknown": 0,
+    "public_with_foot_denied": 0
+  },
+  "graph": {
+    "nodes": 800013,
+    "edges": 1777285,
+    "missing_endpoints": 0,
+    "duplicate_node_ids": 0,
+    "weak_components": 2568,
+    "largest_component": 758725,
+    "nonpositive_or_nonfinite_lengths": 0,
+    "max_edge_chord_error_m": 1.1368683772161603e-13,
+    "denied_foot_edges": 0,
+    "access_denied_without_foot_override": 0,
+    "highway_counts": {
+      "residential": 1043916,
+      "tertiary": 180336,
+      "track": 123690,
+      "footway": 118030,
+      "service": 115094,
+      "secondary": 60406,
+      "primary": 55996,
+      "unclassified": 30530,
+      "path": 24560,
+      "living_street": 12490,
+      "primary_link": 3452,
+      "pedestrian": 3324,
+      "steps": 2595,
+      "secondary_link": 1240,
+      "tertiary_link": 1004,
+      "cycleway": 300,
+      "trunk": 232,
+      "road": 62,
+      "trunk_link": 28
+    }
+  },
+  "reference_accessibility": [
+    {
+      "scenario": "strict",
+      "entrances": 1,
+      "missing_entrance_nodes": 0,
+      "max_distance_error_m": 0.0,
+      "finite_status_mismatches": 0,
+      "max_connector_geometry_error_m": 1.4210854715202004e-14,
+      "thresholds": [
+        {
+          "threshold_m": 500,
+          "served_population": 2295.115623474121,
+          "percent": 0.02645443194592881
+        },
+        {
+          "threshold_m": 800,
+          "served_population": 7692.247734069824,
+          "percent": 0.08866396189841884
+        },
+        {
+          "threshold_m": 1000,
+          "served_population": 13215.830383300781,
+          "percent": 0.1523310119577995
+        }
+      ]
+    },
+    {
+      "scenario": "provisional",
+      "entrances": 518,
+      "missing_entrance_nodes": 0,
+      "max_distance_error_m": 0.0,
+      "finite_status_mismatches": 0,
+      "max_connector_geometry_error_m": 1.4210854715202004e-14,
+      "thresholds": [
+        {
+          "threshold_m": 500,
+          "served_population": 445073.5528822802,
+          "percent": 5.130097976429809
+        },
+        {
+          "threshold_m": 800,
+          "served_population": 915672.8333355933,
+          "percent": 10.554415823959644
+        },
+        {
+          "threshold_m": 1000,
+          "served_population": 1252786.1069001965,
+          "percent": 14.440119908917538
+        }
+      ]
+    }
+  ],
+  "candidates_and_selection": {
+    "feasible_count": 4571,
+    "parent_groups": 3551,
+    "ranked_count": 4030,
+    "min_area": 5001.476239497779,
+    "max_area_field_difference": 0.0,
+    "max_compactness_difference": 1.1102230246251565e-16,
+    "min_compactness": 0.05007635380444784,
+    "candidate_valid": true,
+    "duplicate_ids": 0,
+    "selected_distinct_groups": 10,
+    "weighted_score_max_difference": 0.0,
+    "greedy_ids_match": true,
+    "additional_unique_people": 82216.62022018433,
+    "unique_newly_served_cells": 877,
+    "before_percent": 10.554415823959644,
+    "after_percent": 11.502077877319225,
+    "rows": [
+      {
+        "id": "site_f1c166bca69414",
+        "latitude": 12.882261221367003,
+        "longitude": 77.61728124420566,
+        "independent_new_people": 10119.030529022217,
+        "reported_new_people": 10119.030529022217,
+        "cumulative": 10119.030529022217,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_3335c38fac423a",
+        "latitude": 12.931472983145323,
+        "longitude": 77.56313096259562,
+        "independent_new_people": 9154.793899536133,
+        "reported_new_people": 9154.793899536133,
+        "cumulative": 19273.82442855835,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_652b9b957d93c5",
+        "latitude": 12.711135320315407,
+        "longitude": 77.70108880548896,
+        "independent_new_people": 8642.242263793945,
+        "reported_new_people": 8642.242263793945,
+        "cumulative": 27916.066692352295,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_5d880400a20249",
+        "latitude": 13.011312965874723,
+        "longitude": 77.52381489702013,
+        "independent_new_people": 8568.75505065918,
+        "reported_new_people": 8568.75505065918,
+        "cumulative": 36484.821743011475,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_0dfcf34cff2404",
+        "latitude": 13.021716689674083,
+        "longitude": 77.67954089716585,
+        "independent_new_people": 8407.98754119873,
+        "reported_new_people": 8407.98754119873,
+        "cumulative": 44892.809284210205,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_c7fee226d22f1f",
+        "latitude": 13.033295016682425,
+        "longitude": 77.55334006123965,
+        "independent_new_people": 8135.573314666748,
+        "reported_new_people": 8135.573314666748,
+        "cumulative": 53028.38259887695,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_d3f66acaf87679",
+        "latitude": 12.885709831918227,
+        "longitude": 77.57617168527872,
+        "independent_new_people": 7705.588985443115,
+        "reported_new_people": 7705.588985443115,
+        "cumulative": 60733.97158432007,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_3cbafd256eae9d",
+        "latitude": 12.919480874904414,
+        "longitude": 77.52804694631617,
+        "independent_new_people": 7458.185863494873,
+        "reported_new_people": 7458.185863494873,
+        "cumulative": 68192.15744781494,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_280a1c1cff2e04",
+        "latitude": 12.886295217302361,
+        "longitude": 77.67192313646089,
+        "independent_new_people": 7029.5262451171875,
+        "reported_new_people": 7029.5262451171875,
+        "cumulative": 75221.68369293213,
+        "legal_status": "Legal availability unverified"
+      },
+      {
+        "id": "site_b0ae57502b253b",
+        "latitude": 13.043995453716393,
+        "longitude": 77.52128942878574,
+        "independent_new_people": 6994.936527252197,
+        "reported_new_people": 6994.936527252197,
+        "cumulative": 82216.62022018433,
+        "legal_status": "Legal availability unverified"
+      }
+    ]
+  },
+  "candidate_reference_paths": [
+    {
+      "id": "site_f1c166bca69414",
+      "reference_cells": 103,
+      "stored_cells": 103,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_3335c38fac423a",
+      "reference_cells": 89,
+      "stored_cells": 89,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_652b9b957d93c5",
+      "reference_cells": 102,
+      "stored_cells": 102,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_5d880400a20249",
+      "reference_cells": 89,
+      "stored_cells": 89,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_0dfcf34cff2404",
+      "reference_cells": 80,
+      "stored_cells": 80,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_c7fee226d22f1f",
+      "reference_cells": 83,
+      "stored_cells": 83,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_d3f66acaf87679",
+      "reference_cells": 75,
+      "stored_cells": 75,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_3cbafd256eae9d",
+      "reference_cells": 84,
+      "stored_cells": 84,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_280a1c1cff2e04",
+      "reference_cells": 93,
+      "stored_cells": 93,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_b0ae57502b253b",
+      "reference_cells": 79,
+      "stored_cells": 79,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_4662586f9ba6ff",
+      "reference_cells": 35,
+      "stored_cells": 35,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_8fdc47343922f2",
+      "reference_cells": 65,
+      "stored_cells": 65,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_004bc43eff4206",
+      "reference_cells": 40,
+      "stored_cells": 40,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_e48b5d14364380",
+      "reference_cells": 26,
+      "stored_cells": 26,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_e1890324693f02",
+      "reference_cells": 47,
+      "stored_cells": 47,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_a68673477b76f0",
+      "reference_cells": 50,
+      "stored_cells": 50,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_a9200950da8669",
+      "reference_cells": 63,
+      "stored_cells": 63,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_9a23b031b252d5",
+      "reference_cells": 46,
+      "stored_cells": 46,
+      "symmetric_difference": 0
+    },
+    {
+      "id": "site_b1a4a9ef20458f",
+      "reference_cells": 1,
+      "stored_cells": 1,
+      "symmetric_difference": 0
+    }
+  ],
+  "hard_exclusions": {
+    "features": 1088854,
+    "categories": {
+      "building": 828410,
+      "road": 242942,
+      "restricted": 6540,
+      "existing_green_space": 4922,
+      "water": 2550,
+      "barrier": 2120,
+      "railway": 1370
+    },
+    "invalid": 0,
+    "all_feasible_checked": 4571,
+    "max_overlap_m2": 8.495472826895142e-06,
+    "failed": [],
+    "fail_count": 0
+  },
+  "thermal": {
+    "scene_dates": [
+      "2025-03-29T05:10:31.714411Z",
+      "2025-04-14T05:10:26.023386Z",
+      "2025-05-08T05:10:31.868853Z"
+    ],
+    "shape": [
+      2122,
+      1856
+    ],
+    "mask_differences": 0,
+    "max_conversion_median_error_c": 0.0,
+    "valid_study_fraction": 0.947402465295381,
+    "min_c": 28.5739688873291,
+    "mean_c": 41.11608191343788,
+    "max_c": 53.86048126220703,
+    "crs": "EPSG:32643",
+    "grid_m": [
+      30.0,
+      30.0
+    ]
+  },
+  "worldcover": {
+    "crs": "EPSG:4326",
+    "shape": [
+      6916,
+      6138
+    ],
+    "classes": {
+      "10": 4384228,
+      "20": 3253928,
+      "30": 2224864,
+      "40": 8049798,
+      "50": 7774389,
+      "60": 353699,
+      "80": 240845,
+      "90": 9218
+    },
+    "resolution": [
+      8.333333333333333e-05,
+      8.333333333333333e-05
+    ],
+    "nodata": 0.0
+  }
+}

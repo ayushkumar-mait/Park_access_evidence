@@ -1,0 +1,33 @@
+{
+  "run_started_utc": "2026-12-01T07:48:14.824215+00:00",
+  "software_tests": {
+    "passed": 106,
+    "log": "completion_evidence/final_tests.log"
+  },
+  "output_consistency": {
+    "passed": 43,
+    "failed": 0,
+    "population": 8675732.02163326,
+    "selected_sites": 10,
+    "additional_people": 82216.62022018433,
+    "before_percent": 10.554415823959628,
+    "after_percent": 11.502077877319207
+  },
+  "independent_raster_graph_routing_exclusions_thermal": "passed; see completion_evidence/independent_calculations.json",
+  "independent_criteria_rows": 4467,
+  "dashboard_checks_passed": 8,
+  "sensitivity_cases": 6,
+  "primary_sensitivity_reproduced": true,
+  "qgis_version": "3.44.14-Solothurn",
+  "qgis_layers": 38,
+  "qgis_reopened": true,
+  "qgis_relative_datasources": 38,
+  "route_detail_maps": 10,
+  "external_evidence_pending": [
+    "field gate/route access",
+    "ownership and legal/planning availability",
+    "authenticated current municipal/ward boundary",
+    "independent census/thermal ground truth"
+  ],
+  "scope": "Computational completion and supplied-data validation, not field/legal or independent observational certification."
+}

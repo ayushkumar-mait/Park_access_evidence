@@ -1,0 +1,15 @@
+boundary 0.19348058296600357
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+population 5.306570291984826
+park_counts 5.457362541987095
+graph 7.452813749958295
+reference_accessibility 13.475517874991056
+candidates_and_selection 15.566221499990206
+candidate_reference_paths 16.31299704196863
+hard_exclusions 34.94968104199506
+thermal 63.729110041982494
+worldcover 64.53499279194511
+DONE

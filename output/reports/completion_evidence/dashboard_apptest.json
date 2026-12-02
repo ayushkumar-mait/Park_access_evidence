@@ -1,0 +1,34 @@
+{
+  "real_startup": {
+    "passed": true,
+    "seconds_cumulative": 8.70997745799832
+  },
+  "strict_all_thresholds_and_candidate_safeguard": {
+    "passed": true,
+    "seconds_cumulative": 17.737776249996386
+  },
+  "provisional_all_thresholds_and_candidate_safeguard": {
+    "passed": true,
+    "seconds_cumulative": 34.272448374948
+  },
+  "custom_scores_and_rank_independent_arithmetic": {
+    "passed": true,
+    "seconds_cumulative": 45.214722999953665
+  },
+  "three_site_selection": {
+    "passed": true,
+    "seconds_cumulative": 48.71757108299062
+  },
+  "heat_candidate_public_and_selected_layer_controls": {
+    "passed": true,
+    "seconds_cumulative": 54.96880987496115
+  },
+  "weight_scenario": {
+    "passed": true,
+    "seconds_cumulative": 59.242677541973535
+  },
+  "download_controls_present": {
+    "passed": true,
+    "seconds_cumulative": 59.243258417001925
+  }
+}

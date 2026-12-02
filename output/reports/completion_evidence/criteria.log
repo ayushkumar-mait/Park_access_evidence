@@ -1,0 +1,53 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+{
+  "rows_ranked_and_heat_unresolved": 4467,
+  "potential_population_max_error": 0.0,
+  "heat_fraction_max_error": 0.0,
+  "raw_heat_max_error_c": 0.0,
+  "raw_deficit_max_error": 0.0,
+  "normalized_population_max_error": 0.0,
+  "normalized_heat_max_error": 0.0,
+  "feasibility_max_error": 0.0,
+  "connectivity_max_error": 0.0,
+  "missing_heat_unranked": 437,
+  "criterion_pearson_correlations": {
+    "population": {
+      "population": 1.0,
+      "deficit": -0.19937594633508995,
+      "feasibility": 0.09108830631134293,
+      "heat": -0.17036895505573607,
+      "connectivity": 0.08880860175874707
+    },
+    "deficit": {
+      "population": -0.19937594633508995,
+      "deficit": 1.0,
+      "feasibility": -0.02285133557523552,
+      "heat": 0.11914487259946807,
+      "connectivity": 0.0003557576459038138
+    },
+    "feasibility": {
+      "population": 0.09108830631134293,
+      "deficit": -0.02285133557523552,
+      "feasibility": 1.0,
+      "heat": -0.11001002616303696,
+      "connectivity": 0.0036959462576952114
+    },
+    "heat": {
+      "population": -0.17036895505573607,
+      "deficit": 0.11914487259946807,
+      "feasibility": -0.11001002616303696,
+      "heat": 1.0,
+      "connectivity": 0.05546819909299973
+    },
+    "connectivity": {
+      "population": 0.08880860175874707,
+      "deficit": 0.0003557576459038138,
+      "feasibility": 0.0036959462576952114,
+      "heat": 0.05546819909299973,
+      "connectivity": 1.0
+    }
+  }
+}

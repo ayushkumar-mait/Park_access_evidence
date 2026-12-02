@@ -1,0 +1,230 @@
+{
+  "project": "/Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final",
+  "checks": [
+    {
+      "check": "All ten full-run stages complete",
+      "passed": true,
+      "detail": "complete"
+    },
+    {
+      "check": "Boundary valid and projected in metres",
+      "passed": true,
+      "detail": "EPSG:32643"
+    },
+    {
+      "check": "Demand IDs unique and counts finite/nonnegative",
+      "passed": true,
+      "detail": "232578 cells; population 8675732.021633"
+    },
+    {
+      "check": "strict: coverage accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "provisional: coverage accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "provisional: 500 m matches demand distances",
+      "passed": true,
+      "detail": "445073.552882 people"
+    },
+    {
+      "check": "provisional: 800 m matches demand distances",
+      "passed": true,
+      "detail": "915672.833336 people"
+    },
+    {
+      "check": "provisional: 1000 m matches demand distances",
+      "passed": true,
+      "detail": "1252786.106900 people"
+    },
+    {
+      "check": "strict: identical Euclidean/network park destinations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "provisional: identical Euclidean/network park destinations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Network manifest matches actual Parquet row counts",
+      "passed": true,
+      "detail": "800013 nodes; 1777285 edges"
+    },
+    {
+      "check": "Four explicit access classes only",
+      "passed": true,
+      "detail": "{'unknown': 4186, 'private': 673, 'public': 41, 'restricted': 22}"
+    },
+    {
+      "check": "No unknown park strict eligible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Feasible candidate IDs unique",
+      "passed": true,
+      "detail": "4571 physical candidates; 4030 ranked"
+    },
+    {
+      "check": "Candidate area/compactness/containment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ranked IDs belong to physical candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Five weights and weighted scores correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Suitability ranks correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Selected count, IDs and parent groups",
+      "passed": true,
+      "detail": "10 selected"
+    },
+    {
+      "check": "Coverage IDs valid: site_f1c166bca69414",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_f1c166bca69414",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_3335c38fac423a",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_3335c38fac423a",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_652b9b957d93c5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_652b9b957d93c5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_5d880400a20249",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_5d880400a20249",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_0dfcf34cff2404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_0dfcf34cff2404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_c7fee226d22f1f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_c7fee226d22f1f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_d3f66acaf87679",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_d3f66acaf87679",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_3cbafd256eae9d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_3cbafd256eae9d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_280a1c1cff2e04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_280a1c1cff2e04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_b0ae57502b253b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_b0ae57502b253b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Run benefit agrees with unique cells",
+      "passed": true,
+      "detail": "82216.620220 people; 877 unique cells"
+    },
+    {
+      "check": "Selected GIS valid and inside boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reported site coordinates inside boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Main map files exist",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "passed": 43,
+    "failed": 0,
+    "population": 8675732.02163326,
+    "selected_sites": 10,
+    "additional_people": 82216.62022018433,
+    "before_percent": 10.554415823959628,
+    "after_percent": 11.502077877319207
+  },
+  "scope": "Output consistency checks only. Not independent shortest-path, native-raster, exclusion-completeness, legal or field verification. Known audit defects can remain even when these checks pass."
+}

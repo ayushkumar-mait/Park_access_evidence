@@ -1,0 +1,59 @@
+{
+  "source_url": "https://api.worldpop.org/v3/raster",
+  "estimate_year": 2025,
+  "units": "people_per_cell",
+  "crs": "EPSG:4326",
+  "bounds": [
+    77.32499897069954,
+    12.658333618700018,
+    77.83749896864954,
+    13.235000283060018
+  ],
+  "pixel_size": [
+    0.0008333333299999986,
+    0.0008333333299999999
+  ],
+  "nodata": -99999.0,
+  "nodata_intersecting_cells": 32431,
+  "valid_source_cell_sum": 10013170.414322946,
+  "source_min": 0.0,
+  "source_max": 139.9630584716797,
+  "semantics": "Modelled people per native cell; district edge fractions applied once; not an exact census",
+  "duplicate_counting_guard": "Unique native row/column IDs; one contribution per ID",
+  "sha256": "b1934cfb905792aaa0cba46db6149a8b91083eb4b3174a247ebf22e3528525a5",
+  "release": "R2025A",
+  "product_citation": {
+    "population": {
+      "100m": {
+        "dataset": "Population (total number of people per grid square)",
+        "text": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025 Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00839",
+        "doi": "10.5258/SOTON/WP00839",
+        "url": "https://hub.worldpop.org/doi/10.5258/SOTON/WP00839"
+      },
+      "1km": {
+        "dataset": "Population at 1 km (total number of people per grid square)",
+        "text": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025 Constrained estimates of 2015-2030 total number of people per grid square at a resolution of 30 arc (approximately 1km at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00840",
+        "doi": "10.5258/SOTON/WP00840",
+        "url": "https://hub.worldpop.org/doi/10.5258/SOTON/WP00840"
+      }
+    },
+    "agesex": {
+      "100m": {
+        "dataset": "Age and sex (people per grid square by sex and age group)",
+        "text": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025. Estimates of 2015-2030 total number of people per grid square broken down by gender and age groupings at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00841",
+        "doi": "10.5258/SOTON/WP00841",
+        "url": "https://hub.worldpop.org/doi/10.5258/SOTON/WP00841"
+      },
+      "1km": {
+        "dataset": "Age and sex at 1 km (people per grid square by sex and age group)",
+        "text": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A., Woods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A.. 2025. Estimates of 2015-2030 total number of people per grid square broken down by gender and age groupings at a resolution of 30 arc (approximately 1km at the equator) R2025A version v1. Global Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237). WorldPop - School of Geography and Environmental Science, University of Southampton. DOI:10.5258/SOTON/WP00842",
+        "doi": "10.5258/SOTON/WP00842",
+        "url": "https://hub.worldpop.org/doi/10.5258/SOTON/WP00842"
+      }
+    }
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

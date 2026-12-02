@@ -1,0 +1,412 @@
+{
+  "qgis_version": "3.44.14-Solothurn",
+  "run_started_utc": "2026-12-01T07:48:14.824215+00:00",
+  "project_file": "qgis/Bengaluru_Park_Analysis.qgz",
+  "reopened": true,
+  "loaded_layers": [
+    {
+      "layer": "baseline_grid",
+      "features": 221482,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "before_after",
+      "features": 232578,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "building_exclusions",
+      "features": 828410,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "candidate_entrances",
+      "features": 4571,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "candidate_land",
+      "features": 4571,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "euclidean_desert",
+      "features": 1,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "euclidean_matched_provisional",
+      "features": 1,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "euclidean_matched_strict",
+      "features": 1,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "euclidean_service",
+      "features": 1,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "existing_green_spaces",
+      "features": 4922,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "land_exclusions",
+      "features": 1088854,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "mapped_protected_areas",
+      "features": 20,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "park_entrances",
+      "features": 518,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "park_entrances_provisional",
+      "features": 518,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "park_entrances_strict",
+      "features": 1,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "pedestrian_network",
+      "features": 813853,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "population_demand",
+      "features": 232578,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "population_surface_heat",
+      "features": 232578,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "potential_open_land",
+      "features": 60293,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "protected_restricted_exclusions",
+      "features": 6540,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "public_parks",
+      "features": 41,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "ranked_candidate_locations",
+      "features": 4030,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "residential",
+      "features": 8285,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "restricted_parks",
+      "features": 695,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "sample_routes",
+      "features": 10,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "selected_sites",
+      "features": 10,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "study_boundary",
+      "features": 1,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "suitability",
+      "features": 4030,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "top10_candidate_locations",
+      "features": 10,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "transport_exclusions",
+      "features": 244312,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "underserved_population",
+      "features": 221991,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "unknown_access_parks",
+      "features": 4186,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "walking_accessibility",
+      "features": 232578,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "walking_accessibility_provisional",
+      "features": 232578,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "walking_accessibility_strict",
+      "features": 232578,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "water_exclusions",
+      "features": 2550,
+      "valid_provider": true,
+      "crs": "EPSG:32643"
+    },
+    {
+      "layer": "land_surface_temperature",
+      "valid_provider": true,
+      "crs": "EPSG:32643",
+      "width": 1856,
+      "height": 2122
+    },
+    {
+      "layer": "landcover",
+      "valid_provider": true,
+      "crs": "EPSG:4326"
+    }
+  ],
+  "selected_site_geometry_checks": [
+    {
+      "id": "site_f1c166bca69414",
+      "qgis_area_m2": 7634.113101900672,
+      "reported_area_m2": 7634.113101894701,
+      "area_matches": true
+    },
+    {
+      "id": "site_3335c38fac423a",
+      "qgis_area_m2": 9371.004237837158,
+      "reported_area_m2": 9371.004237851997,
+      "area_matches": true
+    },
+    {
+      "id": "site_652b9b957d93c5",
+      "qgis_area_m2": 12358.770621441305,
+      "reported_area_m2": 12358.77062144346,
+      "area_matches": true
+    },
+    {
+      "id": "site_5d880400a20249",
+      "qgis_area_m2": 5447.499001379125,
+      "reported_area_m2": 5447.499001372701,
+      "area_matches": true
+    },
+    {
+      "id": "site_0dfcf34cff2404",
+      "qgis_area_m2": 5005.405004832894,
+      "reported_area_m2": 5005.4050048460085,
+      "area_matches": true
+    },
+    {
+      "id": "site_c7fee226d22f1f",
+      "qgis_area_m2": 9771.893495647237,
+      "reported_area_m2": 9771.89349565337,
+      "area_matches": true
+    },
+    {
+      "id": "site_d3f66acaf87679",
+      "qgis_area_m2": 5356.823717063991,
+      "reported_area_m2": 5356.823717086021,
+      "area_matches": true
+    },
+    {
+      "id": "site_3cbafd256eae9d",
+      "qgis_area_m2": 10161.866480083205,
+      "reported_area_m2": 10161.86648007612,
+      "area_matches": true
+    },
+    {
+      "id": "site_280a1c1cff2e04",
+      "qgis_area_m2": 7489.215285256505,
+      "reported_area_m2": 7489.215285261687,
+      "area_matches": true
+    },
+    {
+      "id": "site_b0ae57502b253b",
+      "qgis_area_m2": 5195.815823733807,
+      "reported_area_m2": 5195.81582374422,
+      "area_matches": true
+    }
+  ],
+  "local_site_contexts": [
+    {
+      "candidate_id": "site_f1c166bca69414",
+      "file": "site_f1c166bca69414_context.png",
+      "extent_m": [
+        783353.6218282846,
+        1424849.8650754455,
+        784735.1831992537,
+        1426269.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_3335c38fac423a",
+      "file": "site_3335c38fac423a_context.png",
+      "extent_m": [
+        777405.2379907394,
+        1430229.8650754455,
+        778820.7972696968,
+        1431669.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_652b9b957d93c5",
+      "file": "site_652b9b957d93c5_context.png",
+      "extent_m": [
+        792613.6218282846,
+        1406009.8650754455,
+        794053.6218282846,
+        1407429.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_5d880400a20249",
+      "file": "site_5d880400a20249_context.png",
+      "extent_m": [
+        773073.6218282846,
+        1439049.8650754455,
+        774473.6218282846,
+        1440429.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_0dfcf34cff2404",
+      "file": "site_0dfcf34cff2404_context.png",
+      "extent_m": [
+        789953.6218282846,
+        1440369.8650754455,
+        791353.6218282846,
+        1441749.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_c7fee226d22f1f",
+      "file": "site_c7fee226d22f1f_context.png",
+      "extent_m": [
+        776193.6218282846,
+        1441489.8650754455,
+        777633.6218282846,
+        1442909.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_d3f66acaf87679",
+      "file": "site_d3f66acaf87679_context.png",
+      "extent_m": [
+        778893.6218282846,
+        1425205.7276412803,
+        780333.6218282846,
+        1426592.5298834299
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_3cbafd256eae9d",
+      "file": "site_3cbafd256eae9d_context.png",
+      "extent_m": [
+        773593.6218282846,
+        1428849.8650754455,
+        775013.6218282846,
+        1430329.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_280a1c1cff2e04",
+      "file": "site_280a1c1cff2e04_context.png",
+      "extent_m": [
+        789273.6218282846,
+        1425369.8650754455,
+        790673.6218282846,
+        1426769.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    },
+    {
+      "candidate_id": "site_b0ae57502b253b",
+      "file": "site_b0ae57502b253b_context.png",
+      "extent_m": [
+        772773.6218282846,
+        1442669.8650754455,
+        774173.6218282846,
+        1444049.8650754455
+      ],
+      "scope": "Rendered mapped context only; not imagery/field proof"
+    }
+  ],
+  "rendered_overview": "qgis/qgis_top10_overview.png",
+  "verification_scope": "Actual QGIS provider loading, saved-project reopen, selected-site geometry/area checks and headless rendering. No desktop GUI or field/legal validation claimed."
+}

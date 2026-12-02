@@ -1,0 +1,130 @@
+{
+  "study_boundary": {
+    "file": "vector/study_boundary.gpkg",
+    "count": 1
+  },
+  "existing_green_spaces": {
+    "file": "vector/existing_green_spaces.gpkg",
+    "count": 4922
+  },
+  "residential": {
+    "file": "vector/residential.gpkg",
+    "count": 8285
+  },
+  "public_parks": {
+    "file": "vector/public_parks.gpkg",
+    "count": 41
+  },
+  "restricted_parks": {
+    "file": "vector/restricted_parks.gpkg",
+    "count": 695
+  },
+  "unknown_access_parks": {
+    "file": "vector/unknown_access_parks.gpkg",
+    "count": 4186
+  },
+  "euclidean_service": {
+    "file": "vector/euclidean_service.gpkg",
+    "count": 1
+  },
+  "euclidean_desert": {
+    "file": "vector/euclidean_desert.gpkg",
+    "count": 1
+  },
+  "baseline_grid": {
+    "file": "vector/baseline_grid.gpkg",
+    "count": 221482
+  },
+  "population_demand": {
+    "file": "vector/population_demand.gpkg",
+    "count": 232578
+  },
+  "pedestrian_network": {
+    "file": "vector/pedestrian_network.gpkg",
+    "count": 813853
+  },
+  "park_entrances_strict": {
+    "file": "vector/park_entrances_strict.gpkg",
+    "count": 1
+  },
+  "park_entrances_provisional": {
+    "file": "vector/park_entrances_provisional.gpkg",
+    "count": 518
+  },
+  "park_entrances": {
+    "file": "vector/park_entrances.gpkg",
+    "count": 518
+  },
+  "population_surface_heat": {
+    "file": "vector/population_surface_heat.gpkg",
+    "count": 232578
+  },
+  "walking_accessibility_strict": {
+    "file": "vector/walking_accessibility_strict.gpkg",
+    "count": 232578
+  },
+  "walking_accessibility_provisional": {
+    "file": "vector/walking_accessibility_provisional.gpkg",
+    "count": 232578
+  },
+  "walking_accessibility": {
+    "file": "vector/walking_accessibility.gpkg",
+    "count": 232578
+  },
+  "underserved_population": {
+    "file": "vector/underserved_population.gpkg",
+    "count": 221991
+  },
+  "sample_routes": {
+    "file": "vector/sample_routes.gpkg",
+    "count": 10
+  },
+  "potential_open_land": {
+    "file": "vector/potential_open_land.gpkg",
+    "count": 60293
+  },
+  "mapped_protected_areas": {
+    "file": "vector/mapped_protected_areas.gpkg",
+    "count": 20
+  },
+  "land_exclusions": {
+    "file": "vector/land_exclusions.gpkg",
+    "count": 1088854
+  },
+  "building_exclusions": {
+    "file": "vector/building_exclusions.gpkg",
+    "count": 828410
+  },
+  "transport_exclusions": {
+    "file": "vector/transport_exclusions.gpkg",
+    "count": 244312
+  },
+  "water_exclusions": {
+    "file": "vector/water_exclusions.gpkg",
+    "count": 2550
+  },
+  "protected_restricted_exclusions": {
+    "file": "vector/protected_restricted_exclusions.gpkg",
+    "count": 6540
+  },
+  "candidate_land": {
+    "file": "vector/candidate_land.gpkg",
+    "count": 4571
+  },
+  "candidate_entrances": {
+    "file": "vector/candidate_entrances.gpkg",
+    "count": 4571
+  },
+  "suitability": {
+    "file": "vector/suitability.gpkg",
+    "count": 4030
+  },
+  "selected_sites": {
+    "file": "vector/selected_sites.gpkg",
+    "count": 10
+  },
+  "before_after": {
+    "file": "vector/before_after.gpkg",
+    "count": 232578
+  }
+}

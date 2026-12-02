@@ -1,0 +1,61 @@
+........................................................................ [ 67%]
+..................................                                       [100%]
+=============================== warnings summary ===============================
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 6 warnings
+tests/test_land_heat_model.py: 3 warnings
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/transform.py:178: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(west, north) * Affine.scale(xsize, -ysize)
+
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 8 warnings
+tests/test_land_heat_model.py: 1 warning
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/numpy/ma/core.py:3524: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+  As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+    super(MaskedArray, type(self)).shape.__set__(self, shape)
+
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 7 warnings
+tests/test_land_heat_model.py: 2 warnings
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/windows.py:360: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x, y = transform * (window.col_off or 0.0, window.row_off or 0.0)
+
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 7 warnings
+tests/test_land_heat_model.py: 2 warnings
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/windows.py:361: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(
+
+tests/test_audit_regressions.py: 2 warnings
+tests/test_completion.py: 2 warnings
+tests/test_integration.py: 2 warnings
+tests/test_population.py: 8 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/src/population/population_analysis.py:39: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x0,y0=transform*(cc,rr);x1,y1=transform*(cc+1,rr+1)
+
+tests/test_integration.py: 30 warnings
+tests/test_land_heat_model.py: 10 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/features.py:430: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return _bounds(geom, north_up=north_up, transform=transform)
+
+tests/test_integration.py::test_complete_pipeline_test_only
+tests/test_land_heat_model.py::test_landcover_categories
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/transform.py:189: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(west, north) * Affine.scale(
+
+tests/test_remediation.py::test_small_osm_file_builds_real_topology_and_polygons
+tests/test_remediation.py::test_small_osm_file_builds_real_topology_and_polygons
+tests/test_remediation.py::test_small_osm_file_builds_real_topology_and_polygons
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/src/data/osm_extract.py:187: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    geom=geometry_transform(project.transform,geom)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+106 passed, 123 warnings in 48.34s

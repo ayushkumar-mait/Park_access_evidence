@@ -1,0 +1,29 @@
+{
+  "nodes": 800654,
+  "directed_edges": 1779095,
+  "weak_components": 2492,
+  "largest_component_nodes": 762956,
+  "network_buffer_m": 1500,
+  "parks": 4832,
+  "mapped_access_points": 19373,
+  "obstacles_by_kind": {
+    "building": 828410,
+    "road": 242942,
+    "water": 2550,
+    "barrier": 2120,
+    "railway": 1370
+  },
+  "restriction_polygons": 6540,
+  "removed_restricted_nodes": 1872,
+  "source_issues": {
+    "invalid_area": 1
+  },
+  "processing_seconds": 1212.853,
+  "completeness": "OSM mapped coverage only; no claim of complete buildings/rights/protected boundaries",
+  "limitations": [
+    "Area relations enclosing bbox without member vertices inside may be absent.",
+    "OSM access tags and gates are mapping evidence, not field/ownership verification.",
+    "Conditional access/opening hours are retained in tags but not time-dependent routing.",
+    "Authoritative statutory protected-area and parcel verification remains unverified."
+  ]
+}

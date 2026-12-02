@@ -1,0 +1,41 @@
+2026-12-01 13:38:04.282 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+/Users/ayushkumar/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/np/7vrv1zpn16719p_9d5bs8fyc0000gn/T/matplotlib-pjsh35c4 because there was an issue with the default path (/Users/ayushkumar/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+{
+  "real_startup": {
+    "passed": true,
+    "seconds_cumulative": 8.70997745799832
+  },
+  "strict_all_thresholds_and_candidate_safeguard": {
+    "passed": true,
+    "seconds_cumulative": 17.737776249996386
+  },
+  "provisional_all_thresholds_and_candidate_safeguard": {
+    "passed": true,
+    "seconds_cumulative": 34.272448374948
+  },
+  "custom_scores_and_rank_independent_arithmetic": {
+    "passed": true,
+    "seconds_cumulative": 45.214722999953665
+  },
+  "three_site_selection": {
+    "passed": true,
+    "seconds_cumulative": 48.71757108299062
+  },
+  "heat_candidate_public_and_selected_layer_controls": {
+    "passed": true,
+    "seconds_cumulative": 54.96880987496115
+  },
+  "weight_scenario": {
+    "passed": true,
+    "seconds_cumulative": 59.242677541973535
+  },
+  "download_controls_present": {
+    "passed": true,
+    "seconds_cumulative": 59.243258417001925
+  }
+}

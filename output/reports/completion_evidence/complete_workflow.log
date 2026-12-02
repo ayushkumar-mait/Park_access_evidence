@@ -1,0 +1,590 @@
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python -m pytest -q
+........................................................................ [ 67%]
+..................................                                       [100%]
+=============================== warnings summary ===============================
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 6 warnings
+tests/test_land_heat_model.py: 3 warnings
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/transform.py:178: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(west, north) * Affine.scale(xsize, -ysize)
+
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 8 warnings
+tests/test_land_heat_model.py: 1 warning
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/numpy/ma/core.py:3524: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+  As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+    super(MaskedArray, type(self)).shape.__set__(self, shape)
+
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 7 warnings
+tests/test_land_heat_model.py: 2 warnings
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/windows.py:360: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x, y = transform * (window.col_off or 0.0, window.row_off or 0.0)
+
+tests/test_audit_regressions.py: 1 warning
+tests/test_completion.py: 1 warning
+tests/test_integration.py: 7 warnings
+tests/test_land_heat_model.py: 2 warnings
+tests/test_population.py: 5 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/windows.py:361: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(
+
+tests/test_audit_regressions.py: 2 warnings
+tests/test_completion.py: 2 warnings
+tests/test_integration.py: 2 warnings
+tests/test_population.py: 8 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/src/population/population_analysis.py:39: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x0,y0=transform*(cc,rr);x1,y1=transform*(cc+1,rr+1)
+
+tests/test_integration.py: 30 warnings
+tests/test_land_heat_model.py: 10 warnings
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/features.py:430: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return _bounds(geom, north_up=north_up, transform=transform)
+
+tests/test_integration.py::test_complete_pipeline_test_only
+tests/test_land_heat_model.py::test_landcover_categories
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/lib/python3.13/site-packages/rasterio/transform.py:189: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(west, north) * Affine.scale(
+
+tests/test_remediation.py::test_small_osm_file_builds_real_topology_and_polygons
+tests/test_remediation.py::test_small_osm_file_builds_real_topology_and_polygons
+tests/test_remediation.py::test_small_osm_file_builds_real_topology_and_polygons
+  /Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/src/data/osm_extract.py:187: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    geom=geometry_transform(project.transform,geom)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+106 passed, 123 warnings in 7.53s
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python scripts/prepare_data.py --offline
+boundary: available
+parks: available
+residential: available
+network: available
+population: available
+landcover: available
+obstacles: available
+restrictions: available
+landsat_manifest: available
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python scripts/run_analysis.py --mode full
+INFO Starting stage: validation
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+INFO Completed stage: validation (5.08 s)
+INFO Created 1 records
+INFO Created 4,922 records
+INFO Created 8,285 records
+INFO Starting stage: park_classification
+INFO Created 41 records
+INFO Created 695 records
+INFO Created 4,186 records
+INFO Completed stage: park_classification (1.17 s)
+INFO Starting stage: baseline
+INFO Created 1 records
+INFO Created 1 records
+INFO Created 221,482 records
+INFO Completed stage: baseline (61.71 s)
+INFO Starting stage: population
+INFO Created 232,578 records
+INFO Completed stage: population (15.70 s)
+INFO Starting stage: walking_network
+INFO Created 813,853 records
+INFO Created 1 records
+INFO Created 518 records
+INFO Created 518 records
+INFO Completed stage: walking_network (319.52 s)
+INFO Starting stage: heat
+INFO Created 232,578 records
+INFO Completed stage: heat (23.37 s)
+INFO Starting stage: accessibility
+INFO Created 232,578 records
+INFO Created 232,578 records
+INFO Created 232,578 records
+INFO Created 221,991 records
+INFO Created 10 records
+INFO Completed stage: accessibility (55.67 s)
+INFO Starting stage: land_cover
+INFO Created 60,293 records
+INFO Completed stage: land_cover (35.38 s)
+INFO Starting stage: land_feasibility
+INFO Created 20 records
+INFO Created 1,088,854 records
+INFO Created 828,410 records
+INFO Created 244,312 records
+INFO Created 2,550 records
+INFO Created 6,540 records
+INFO Created 4,571 records
+INFO Completed stage: land_feasibility (120.86 s)
+INFO Starting stage: suitability_optimization
+INFO Created 4,571 records
+INFO Created 4,030 records
+INFO Created 10 records
+INFO Created 232,578 records
+INFO Completed stage: suitability_optimization (79.24 s)
+{
+  "status": "complete",
+  "stages": {
+    "validation": {
+      "status": "complete",
+      "seconds": 5.078,
+      "process_peak_rss_mb": 876.28,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "park_classification": {
+      "status": "complete",
+      "seconds": 1.17,
+      "process_peak_rss_mb": 876.28,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "baseline": {
+      "status": "complete",
+      "seconds": 61.712,
+      "process_peak_rss_mb": 876.28,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "population": {
+      "status": "complete",
+      "seconds": 15.698,
+      "process_peak_rss_mb": 876.28,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "walking_network": {
+      "status": "complete",
+      "seconds": 319.52,
+      "process_peak_rss_mb": 1806.27,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "heat": {
+      "status": "complete",
+      "seconds": 23.373,
+      "process_peak_rss_mb": 1806.27,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "accessibility": {
+      "status": "complete",
+      "seconds": 55.668,
+      "process_peak_rss_mb": 1806.27,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "land_cover": {
+      "status": "complete",
+      "seconds": 35.382,
+      "process_peak_rss_mb": 1806.27,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "land_feasibility": {
+      "status": "complete",
+      "seconds": 120.858,
+      "process_peak_rss_mb": 1873.45,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    "suitability_optimization": {
+      "status": "complete",
+      "seconds": 79.242,
+      "process_peak_rss_mb": 1873.45,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    }
+  }
+}
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python scripts/evaluate_available.py
+{"validated_vector_layers": 32, "status": "passed"}
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python scripts/finalize_reports.py
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+{
+  "actual_run_status": "complete",
+  "mandatory_stages_passed": 10,
+  "selected_sites": 10,
+  "selected_distinct_parent_groups": 10,
+  "max_hard_exclusion_overlap_m2": 8.18322569483363e-10,
+  "benefit_recomputed_from_unique_native_ids": 82216.62022018433,
+  "unique_newly_served_cells": 877,
+  "all_candidate_scores_reproduced": true,
+  "mapped_protected_areas": 20,
+  "authoritative_statutory_coverage": "unverified",
+  "coverage_comparison": {
+    "scenario": "provisional",
+    "threshold_m": 800,
+    "total_population": 8675732.02163326,
+    "before_served_population": 915672.8333355933,
+    "additional_unique_population": 82216.62022018433,
+    "modelled_after_served_population": 997889.4535557777,
+    "before_served_percent": 10.554415823959628,
+    "modelled_after_served_percent": 11.502077877319207,
+    "percentage_point_gain": 0.9476620533595796,
+    "semantics": "Modelled coverage of preliminary parks; not observed construction benefit; legal availability unverified"
+  },
+  "population_provider_comparison": {
+    "source_url": "https://api.worldpop.org/v3/population",
+    "request_year": 2025,
+    "comparison_scope": "Independent API aggregation of the same WorldPop product; not independent census accuracy validation",
+    "status_code": 200,
+    "response": {
+      "total_population": 8675790.26,
+      "area_km2": 2191.6444,
+      "population_density": 3958.58,
+      "data_year": 2025,
+      "data_source": "WorldPop Global2 R2025A, 100 m",
+      "processing_time_ms": 287,
+      "task_id": "f253cf2c-603f-4d2c-a4cb-d4d6f613ec4e"
+    }
+  },
+  "field_validation": "not_performed",
+  "legal_status_counts": {
+    "Legal availability unverified": 10
+  },
+  "machine_run_report_unchanged_by_this_script": true
+}
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python scripts/benchmark_scales.py
+[
+  {
+    "scale": "neighbourhood_analytic_window",
+    "area_km2": 4.0,
+    "source_open_regions": 229,
+    "feasible_candidates": 7,
+    "seconds": 0.413,
+    "process_peak_rss_mb": 803.11,
+    "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+  },
+  {
+    "scale": "ward_sized_analytic_window_not_actual_ward",
+    "area_km2": 36.0,
+    "source_open_regions": 1659,
+    "feasible_candidates": 133,
+    "seconds": 0.405,
+    "process_peak_rss_mb": 803.11,
+    "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+  },
+  {
+    "scale": "full_actual_study",
+    "area_km2": 2194.194451122286,
+    "stage_measurements": {
+      "validation": {
+        "status": "complete",
+        "seconds": 5.078,
+        "process_peak_rss_mb": 876.28,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "park_classification": {
+        "status": "complete",
+        "seconds": 1.17,
+        "process_peak_rss_mb": 876.28,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "baseline": {
+        "status": "complete",
+        "seconds": 61.712,
+        "process_peak_rss_mb": 876.28,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "population": {
+        "status": "complete",
+        "seconds": 15.698,
+        "process_peak_rss_mb": 876.28,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "walking_network": {
+        "status": "complete",
+        "seconds": 319.52,
+        "process_peak_rss_mb": 1806.27,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "heat": {
+        "status": "complete",
+        "seconds": 23.373,
+        "process_peak_rss_mb": 1806.27,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "accessibility": {
+        "status": "complete",
+        "seconds": 55.668,
+        "process_peak_rss_mb": 1806.27,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "land_cover": {
+        "status": "complete",
+        "seconds": 35.382,
+        "process_peak_rss_mb": 1806.27,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "land_feasibility": {
+        "status": "complete",
+        "seconds": 120.858,
+        "process_peak_rss_mb": 1873.45,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      },
+      "suitability_optimization": {
+        "status": "complete",
+        "seconds": 79.242,
+        "process_peak_rss_mb": 1873.45,
+        "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+      }
+    },
+    "candidate_generation": {
+      "input_regions": 60293,
+      "area_prefilter_regions": 6554,
+      "count_cap_applied": false,
+      "computationally_discarded_candidates": 0,
+      "chunk_size": 256,
+      "feasible_fragments": 4571,
+      "parent_site_groups": 3551,
+      "network_benefit_candidates": 4571,
+      "heuristic_truncation": false
+    }
+  }
+]
+RUN: /Users/ayushkumar/Documents/Codex/2026-11-13/imp/work/venv/bin/python scripts/verify_outputs.py
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+{
+  "project": "/Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final",
+  "checks": [
+    {
+      "check": "All ten full-run stages complete",
+      "passed": true,
+      "detail": "complete"
+    },
+    {
+      "check": "Boundary valid and projected in metres",
+      "passed": true,
+      "detail": "EPSG:32643"
+    },
+    {
+      "check": "Demand IDs unique and counts finite/nonnegative",
+      "passed": true,
+      "detail": "232578 cells; population 8675732.021633"
+    },
+    {
+      "check": "strict: coverage accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "provisional: coverage accounting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "provisional: 500 m matches demand distances",
+      "passed": true,
+      "detail": "445073.552882 people"
+    },
+    {
+      "check": "provisional: 800 m matches demand distances",
+      "passed": true,
+      "detail": "915672.833336 people"
+    },
+    {
+      "check": "provisional: 1000 m matches demand distances",
+      "passed": true,
+      "detail": "1252786.106900 people"
+    },
+    {
+      "check": "strict: identical Euclidean/network park destinations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "provisional: identical Euclidean/network park destinations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Network manifest matches actual Parquet row counts",
+      "passed": true,
+      "detail": "800013 nodes; 1777285 edges"
+    },
+    {
+      "check": "Four explicit access classes only",
+      "passed": true,
+      "detail": "{'unknown': 4186, 'private': 673, 'public': 41, 'restricted': 22}"
+    },
+    {
+      "check": "No unknown park strict eligible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Feasible candidate IDs unique",
+      "passed": true,
+      "detail": "4571 physical candidates; 4030 ranked"
+    },
+    {
+      "check": "Candidate area/compactness/containment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ranked IDs belong to physical candidates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Five weights and weighted scores correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Suitability ranks correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Selected count, IDs and parent groups",
+      "passed": true,
+      "detail": "10 selected"
+    },
+    {
+      "check": "Coverage IDs valid: site_f1c166bca69414",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_f1c166bca69414",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_3335c38fac423a",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_3335c38fac423a",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_652b9b957d93c5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_652b9b957d93c5",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_5d880400a20249",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_5d880400a20249",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_0dfcf34cff2404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_0dfcf34cff2404",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_c7fee226d22f1f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_c7fee226d22f1f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_d3f66acaf87679",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_d3f66acaf87679",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_3cbafd256eae9d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_3cbafd256eae9d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_280a1c1cff2e04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_280a1c1cff2e04",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Coverage IDs valid: site_b0ae57502b253b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Increment and cumulative benefit: site_b0ae57502b253b",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Run benefit agrees with unique cells",
+      "passed": true,
+      "detail": "82216.620220 people; 877 unique cells"
+    },
+    {
+      "check": "Selected GIS valid and inside boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reported site coordinates inside boundary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Main map files exist",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "passed": 43,
+    "failed": 0,
+    "population": 8675732.02163326,
+    "selected_sites": 10,
+    "additional_people": 82216.62022018433,
+    "before_percent": 10.554415823959628,
+    "after_percent": 11.502077877319207
+  },
+  "scope": "Output consistency checks only. Not independent shortest-path, native-raster, exclusion-completeness, legal or field verification. Known audit defects can remain even when these checks pass."
+}
+QFSFileEngine::open: No file name specified
+qt.qpa.fonts: Populating font family aliases took 104 ms. Replace uses of missing font family "Open Sans" with one that exists to avoid this cost. 
+QGIS 3.44.14-Solothurn initialized
+/Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/scripts/build_qgis_project.py:96: DeprecationWarning: QgsLayoutItemLabel.setFont() is deprecated
+  title=QgsLayoutItemLabel(layout);title.setText(f'{area_name}: preliminary park locations\n{access_label} access; legal availability unverified');title.setFont(QFont('Helvetica',12));layout.addLayoutItem(title);title.attemptMove(QgsLayoutPoint(12,7));title.attemptResize(QgsLayoutSize(185,20))
+/Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/scripts/build_qgis_project.py:98: DeprecationWarning: QgsLayoutItemLabel.setFont() is deprecated
+  north=QgsLayoutItemLabel(layout);north.setText('N ↑');north.setFont(QFont('Helvetica',16));layout.addLayoutItem(north);north.attemptMove(QgsLayoutPoint(178,33));north.attemptResize(QgsLayoutSize(17,12))
+/Users/ayushkumar/Documents/Codex/2026-11-13/imp/outputs/Park_Analysis_Final/scripts/build_qgis_project.py:100: DeprecationWarning: QgsLayoutItemLabel.setFont() is deprecated
+  note=QgsLayoutItemLabel(layout);note.setText('Red points: greedy selection order. Green polygons: public/permissive source class.\nEPSG:32643 | © OSM contributors/Geofabrik 2026-11-12, ODbL; WorldPop 2025 CC BY 4.0\nAll sites require field, ownership and planning review. No construction or cooling benefit is observed.');note.setFont(QFont('Helvetica',8));layout.addLayoutItem(note);note.attemptMove(QgsLayoutPoint(12,260));note.attemptResize(QgsLayoutSize(187,25));project.layoutManager().addLayout(layout)
+ERROR 6: The PNG driver does not support update access to existing datasets.
+{"qgis": "3.44.14-Solothurn", "layers": 38, "selected_geometries": 10, "context_maps": 10, "reopened": true}
+Complete. Run: python -m streamlit run dashboard/app.py

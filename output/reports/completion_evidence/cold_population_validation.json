@@ -1,0 +1,12 @@
+{
+  "seconds": 2.417387542023789,
+  "stats": {
+    "total_population": 8675732.02163326,
+    "nodata_boundary_cells": 32431,
+    "method": "native cells; projected boundary-area fractions; vectorized blocks; uniform within edge cell"
+  },
+  "cells": 232578,
+  "ids_match_cached_v2": true,
+  "max_population_difference": 5.684341886080802e-14,
+  "max_origin_difference_m": 0.0
+}

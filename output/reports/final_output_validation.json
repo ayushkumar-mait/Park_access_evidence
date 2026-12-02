@@ -1,0 +1,44 @@
+{
+  "actual_run_status": "complete",
+  "mandatory_stages_passed": 10,
+  "selected_sites": 10,
+  "selected_distinct_parent_groups": 10,
+  "max_hard_exclusion_overlap_m2": 8.18322569483363e-10,
+  "benefit_recomputed_from_unique_native_ids": 82216.62022018433,
+  "unique_newly_served_cells": 877,
+  "all_candidate_scores_reproduced": true,
+  "mapped_protected_areas": 20,
+  "authoritative_statutory_coverage": "unverified",
+  "coverage_comparison": {
+    "scenario": "provisional",
+    "threshold_m": 800,
+    "total_population": 8675732.02163326,
+    "before_served_population": 915672.8333355933,
+    "additional_unique_population": 82216.62022018433,
+    "modelled_after_served_population": 997889.4535557777,
+    "before_served_percent": 10.554415823959628,
+    "modelled_after_served_percent": 11.502077877319207,
+    "percentage_point_gain": 0.9476620533595796,
+    "semantics": "Modelled coverage of preliminary parks; not observed construction benefit; legal availability unverified"
+  },
+  "population_provider_comparison": {
+    "source_url": "https://api.worldpop.org/v3/population",
+    "request_year": 2025,
+    "comparison_scope": "Independent API aggregation of the same WorldPop product; not independent census accuracy validation",
+    "status_code": 200,
+    "response": {
+      "total_population": 8675790.26,
+      "area_km2": 2191.6444,
+      "population_density": 3958.58,
+      "data_year": 2025,
+      "data_source": "WorldPop Global2 R2025A, 100 m",
+      "processing_time_ms": 287,
+      "task_id": "f253cf2c-603f-4d2c-a4cb-d4d6f613ec4e"
+    }
+  },
+  "field_validation": "not_performed",
+  "legal_status_counts": {
+    "Legal availability unverified": 10
+  },
+  "machine_run_report_unchanged_by_this_script": true
+}

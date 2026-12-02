@@ -1,0 +1,13 @@
+{
+  "classes": {
+    "unknown": 4186,
+    "private": 673,
+    "public": 41,
+    "restricted": 22
+  },
+  "strict_park_eligible": 33,
+  "provisional_park_eligible": 281,
+  "probable_still_unverified": 248,
+  "strict_definition": "Explicit public access source evidence; does not assert field verification",
+  "provisional_definition": "Adds permissive access and parks with both mapped gate and walkable boundary crossing; access remains unverified"
+}

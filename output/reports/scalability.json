@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "scale": "neighbourhood_analytic_window",
+      "area_km2": 4.0,
+      "source_open_regions": 229,
+      "feasible_candidates": 7,
+      "seconds": 0.413,
+      "process_peak_rss_mb": 803.11,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    {
+      "scale": "ward_sized_analytic_window_not_actual_ward",
+      "area_km2": 36.0,
+      "source_open_regions": 1659,
+      "feasible_candidates": 133,
+      "seconds": 0.405,
+      "process_peak_rss_mb": 803.11,
+      "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+    },
+    {
+      "scale": "full_actual_study",
+      "area_km2": 2194.194451122286,
+      "stage_measurements": {
+        "validation": {
+          "status": "complete",
+          "seconds": 5.078,
+          "process_peak_rss_mb": 876.28,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "park_classification": {
+          "status": "complete",
+          "seconds": 1.17,
+          "process_peak_rss_mb": 876.28,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "baseline": {
+          "status": "complete",
+          "seconds": 61.712,
+          "process_peak_rss_mb": 876.28,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "population": {
+          "status": "complete",
+          "seconds": 15.698,
+          "process_peak_rss_mb": 876.28,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "walking_network": {
+          "status": "complete",
+          "seconds": 319.52,
+          "process_peak_rss_mb": 1806.27,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "heat": {
+          "status": "complete",
+          "seconds": 23.373,
+          "process_peak_rss_mb": 1806.27,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "accessibility": {
+          "status": "complete",
+          "seconds": 55.668,
+          "process_peak_rss_mb": 1806.27,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "land_cover": {
+          "status": "complete",
+          "seconds": 35.382,
+          "process_peak_rss_mb": 1806.27,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "land_feasibility": {
+          "status": "complete",
+          "seconds": 120.858,
+          "process_peak_rss_mb": 1873.45,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        },
+        "suitability_optimization": {
+          "status": "complete",
+          "seconds": 79.242,
+          "process_peak_rss_mb": 1873.45,
+          "memory_measure": "cumulative process peak RSS, not incremental stage allocation"
+        }
+      },
+      "candidate_generation": {
+        "input_regions": 60293,
+        "area_prefilter_regions": 6554,
+        "count_cap_applied": false,
+        "computationally_discarded_candidates": 0,
+        "chunk_size": 256,
+        "feasible_fragments": 4571,
+        "parent_site_groups": 3551,
+        "network_benefit_candidates": 4571,
+        "heuristic_truncation": false
+      }
+    }
+  ],
+  "ward_boundary_status": "Actual ward benchmark unavailable: current ward geometry not authenticated; analytic window is not labelled as an administrative ward"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "validated_existing_composite",
+  "source_scenes": [
+    {
+      "id": "LC08_L2SP_144051_20250329_02_T1",
+      "datetime_utc": "2025-03-29T05:10:31.714411Z",
+      "cloud_percent": 0.28
+    },
+    {
+      "id": "LC08_L2SP_144051_20250414_02_T1",
+      "datetime_utc": "2025-04-14T05:10:26.023386Z",
+      "cloud_percent": 0.92
+    },
+    {
+      "id": "LC09_L2SP_144051_20250508_02_T1",
+      "datetime_utc": "2025-05-08T05:10:31.868853Z",
+      "cloud_percent": 5.73
+    }
+  ],
+  "conversion_celsius": "DN * 0.00341802 + 149 - 273.15",
+  "qa_pixel_rejected_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "max_st_uncertainty_k": 3.0,
+  "valid_study_fraction": 0.947402465295381,
+  "compared_pixels": 3938432,
+  "max_absolute_validation_difference_c": 0.0,
+  "crs": "EPSG:32643",
+  "delivered_grid_m": [
+    30.0,
+    30.0
+  ],
+  "native_thermal_resolution_m": 100,
+  "min_c": 28.5739688873291,
+  "mean_c": 41.11608191343788,
+  "max_c": 53.86048126220703,
+  "sha256": "b1a5d577cf42cf615e45c4c6518d4ec4f64fb302ec1cabfacdd1abf86fd3531e",
+  "limitations": [
+    "Three low-cloud dates are not the complete climate of Bengaluru.",
+    "Surface temperature is not pedestrian air temperature.",
+    "30m delivered pixels are not independent 30m thermal observations.",
+    "No temperatures filled in missing regions."
+  ]
+}
